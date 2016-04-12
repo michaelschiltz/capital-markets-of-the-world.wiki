@@ -28,4 +28,4 @@
 * what is possible
 * what does Philippe have in mind?
 * mentioning student evaluations and demand for Bit-by-bit course
-*reception of ideas within other departments
+* reception of ideas within other departments
