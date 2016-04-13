@@ -37,8 +37,11 @@
 ### Bilbao
 * volumes in compactus room sorted
 
+### Bordeaux
+* volume 1871-1872 to be united with Bordeaux collection in Barton
 
-
+### Brussels
+* 
 ### Copenhague
 * vol 1921 in compactus room identified
 
