@@ -2,7 +2,7 @@
 
 ## Rothschild
 ### Alexandria
-*volumes in compactus sorted
+* volumes in compactus sorted
 
 ### Amsterdam
 * vol 1918(1) identified, sorted together with other volumes in compactus
@@ -18,14 +18,32 @@
 ### Barcelona
 * volumes in compactus sorted
 * volumes 1930(2)-1935; run 1953-1970 left on shelves 59-60-61
+
 ### Basel
-* sorting finished
+* volumes 1879-1880, 1881-1882, 1888, 1883-1884, 1885-1887, 1901, 1906 to be brought to compactus room
+* vols 1944 and later to be left on shelves 1, 2, 3, 33, 34, 48, 49
+
+### Belgrad
+* volumes in compactus identified, to be united with volumes in TLS003 & TLS005
+
+### Berlin
+* volumes 1888-1889, 1890-1891, 1892-1893, 1894 to be united with volumes in TLS003
+* volumes 1955 and later to be left on shelves 20, 21, 26, 27, 28, 29
+* vol 1958, 1961 identified
+
+### Bern
+* volumes in compactus room to be left on shelf 30
+
+### Bilbao
+* volumes in compactus room sorted
+
+
 
 ### Copenhague
 * vol 1921 in compactus room identified
 
 ### Genoa
-*sorting finished
+* sorting finished
 
 ### London
 * volumes in compactus-room sorted
