@@ -3,7 +3,6 @@
 ## Rothschild
 ### Alexandria
 * volumes in compactus sorted
-![Alexandria](https://drive.google.com/open?id=1qn79UDcEgjjmbZXj__ualjs4M9Ygpd5lJQ)
 
 ### Amsterdam
 * vol 1918(1) identified, sorted together with other volumes in compactus
