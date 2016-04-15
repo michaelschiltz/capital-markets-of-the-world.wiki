@@ -42,15 +42,39 @@
 * volume 1871-1872 to be united with Bordeaux collection in Barton
 
 ### Brussels
-* 
+* volumes 1874-1877 to be shipped from Barton to Rothschild
+* volumes 1878-1880 (now in TLS009) to be united with compactus volumes
+* vols. 1881-1885 identified/sorted
+* vols 1998-1999 identified/sorted
+* does 1903 exist in 1 volume (not found in compactus on shelf 8)?
+* vols 1903-1911 to be left on shelves 35-36
+* vols 1912-... to be left on shelves
+* vol 1932(3) to be united with compactus volumes
+* vol 1954, 1955, 1956, ... (all *appendices*) to be shipped from Barton to Rothschild
+* vol 1970 to be united with compactus volumes
 
+### Budapest
+* vols 1897-1913 sorted
+* vols 1914-... to be left on shelves 3-4-13
 
+### Caire
+* sorted
 
 ### Copenhague
 * vol 1921 in compactus room identified
 
 ### Genoa
 * sorting finished
+
+### Hamburg
+* compactus volume 1898 identified; to be united with volumes in TLS003
+* early volumes in Barton to be shipped to TLS003
+* vols 1950-1954 (in TLS009) to be united with vols in compactus
+* larger part left on shelves
+
+### Istanbul
+* vols in compactus identified (to be left as they are)
+* vol 1969(1/2) to be moved to compactus room
 
 ### London
 * volumes in compactus-room sorted
