@@ -76,11 +76,41 @@
 * vols in compactus identified (to be left as they are)
 * vol 1969(1/2) to be moved to compactus room
 
+### Johannesburg
+* vol. 1963-1965 not found in compactus
+
+### Lausanne
+* to be left on shelves 10, 42, 43
+
+### Lille
+* vols. in TLS009 to be left
+* vols. in compactus identified and sorted; vols. on shelves 54-55 left as is.
+* vols. in compactus left as is (shelf 63)
+
+### Lisbon
+* vols. in TLS009 left on shelves 126-127
+* vols. in compactus left of shelf 63
+
+
 ### London
 * volumes in compactus-room sorted
 * volumes 1871/1872, 1892, 1908(1) identified in TLS003 identified
 * volumes 1890, 1891 identified in TLS009
 * volumes 1892 (2), 1893 (1/2), 1894 (1/2), 1895 (1/2) in TLS009.
+* vols. on shelves 63-64-65-66 left as is
+
+### Luxembourg
+* vols. in compactus left on shelf (43)
+
+### Lyon
+* vols. in compactus left on shelves 43-44-66-67
+
+### Madrid
+* left as is
+
+### Marseilles
+* vols. in compactus left on 14-15-16-25
+
 
  
 ## Barton
