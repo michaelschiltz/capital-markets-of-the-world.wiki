@@ -110,7 +110,9 @@
 
 ### Marseilles
 * vols. in compactus left on 14-15-16-25
+* this collection is very scattered among several shelves in different rooms...
 
+### Mexico
 
  
 ## Barton
