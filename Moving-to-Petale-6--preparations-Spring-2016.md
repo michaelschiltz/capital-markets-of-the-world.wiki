@@ -113,6 +113,27 @@
 * this collection is very scattered among several shelves in different rooms...
 
 ### Mexico
+* left in TLS009
+
+### Milan
+* volumes 1899 and 1900 in compactus room
+* vols. in TLS003 identified
+* vols. in Rothschild left in place
+
+### Moscow
+* vols. in TLS003 identified
+
+### Nancy
+* vols. in TLS005 identified
+
+### Nantes
+* vols. in TLS005 ~~not found (?)~~ > identified
+
+### New York
+* vols. in TLS003 (1913, 1938, 1939) identified
+
+### Oslo
+* 
 
  
 ## Barton
