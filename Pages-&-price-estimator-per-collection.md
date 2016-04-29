@@ -3,27 +3,33 @@
 ### Alexandria
 * 1894-1935
 * 1932; 1p./day (factually less)
+*
 
 ### Amsterdam
 * 1871-1940
 * 1900: 2p./day
 * 1944: 2p./day
+* 
 
 ### Antwerp	
 * 1873-1935
 * 1927: 4p./day
+*
 
 ### Athens	
 * 1886-1935
 * 1935: 4p./day
+*
 
 ### Barcelona	
 * 1895-1935
 * 1928: 8p./day 
+*
 
 ### Basel	
 * 1879-1940
 * [1944: 4p./day]
+*
 
 ### Belgrad	
 * 1921-1935
@@ -33,13 +39,15 @@
 * 1884-1935
 * 1899: 2p./day
 * 1934: 8p./day
-
+* 
 ### Bern	
 * 1929-1935
+* 
 
 ### Bilbao	
 * 1900-1931
 * 1921: 4p./day 
+*
 
 ### Bordeaux	
 * 1893-1940
@@ -47,7 +55,8 @@
 ### Brussels	
 * 1871-1940
 * 1921: 8p./day
-*1934: 12p./day
+* 1934: 12p./day
+*
 
 ### Bucarest	
 * 1896-1935
@@ -103,9 +112,9 @@
 
 ### London	
 * 1873-1940
-* vol. 1911 (1)(2): 16 pages per day. > 16^(365-(2^52))= 4320p/year / 1870-1914 44years > 190080 pages
-* vol. 1933(1): 20 pages per day. > 20^(365-(2^52))=  5400p/year / 1918-1940 > 24 years > 129600 pages
-* ...in other words, a very rough estimate of the whole prewar period would amount to not more than 350,000 pages, i.e.an investment of CHF560,000
+* vol. 1911 (1)(2): 16 pages per day. > 16^(365-52))= 5008p/year / 1870-1914 44years > 220352 pages
+* vol. 1933(1): 20 pages per day. > 20^(365-52))=  6260p/year / 1918-1940 > 24 years > 150240 pages
+* ...in other words, a very rough estimate of the whole prewar period would amount to not more than 370,000 pages
 
 ### Luxembourg	
 * 1920-1935
