@@ -2,7 +2,7 @@
 
 ### Alexandria
 * 1894-1935; 
-* 1932; 1p./day (factually less): 42^(312^1)=
+* 1932; 1p./day (factually less): 42^(312^1)= 
 *
 
 ### Amsterdam
