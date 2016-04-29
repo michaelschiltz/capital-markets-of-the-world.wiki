@@ -3,231 +3,272 @@
 ### Alexandria
 * 1894-1935; 
 * 1932; 1p./day (factually less): 42^(312^1)= 13104
-* 
+* **total**:
 
 ### Amsterdam
 * 1871-1940
 * 1900: 2p./day: 30^(312^2)= 18720
 * 1944: 2p./day: 40^(312^2)= 24960
-* 
+* **total**:
 
 ### Antwerp	
 * 1873-1935
 * 1927: 4p./day: 64^(312^4)= 79872
-*
+* **total**:
 
 ### Athens	
 * 1886-1935
 * 1935: 4p./day: 50^(312^4)= 62400
-*
+* **total**:
 
 ### Barcelona	
 * 1895-1935
 * 1928: 8p./day: 41^(312^8)= 102336
-*
+* **total**:
 
 ### Basel	
 * 1879-1940
 * [1944: 4p./day]: 62^(312^4)= 77376
-*
+* **total**:
 
 ### Belgrad	
 * 1921-1935
 * 1935: 1p./day: 15^(312^1)= 3680
-*
+* **total**:
 
 ### Berlin	
 * 1884-1935
 * 1899: 2p./day: 16^(312^2)= 9984
 * 1934: 8p./day: 35^(312^8)= 87360
-* 
+* **total**:
 
 ### Bern	
 * 1929-1935
-* 
+* **total**:
 
 ### Bilbao	
 * 1900-1931
 * 1921: 4p./day: 31^(312^4)= 38688
-*
+* **total**:
 
 ### Bordeaux	
 * 1893-1940
+* **total**:
 
 ### Brussels	
 * 1871-1940
 * 1921: 8p./day: 50^(312^8)= 124800
 * 1934: 12p./day: 20^(312^12)= 74880
-*
+* **total**:
 
 ### Bucarest	
 * 1896-1935
+* **total**:
 
 ### Budapest	
 * 1897-1935
 * 1914: 4p./day: 18^(312^4)= 22464
 * 1930: 4p./day: 20^(312^4)= 24960
+* **total**:
 
 ### Buenos Aires	
 * 1895-1936
+**total**:
 
 ### Cairo	
 * 1907-1935
 * 1935: 1p./day: 29^(312^1)= 9048
+* **total**:
 
 ### Copenhagen	
 * 1900-1935
 * 1921: 1p./day: 22^(312^1)= 6864
 * 1930: 1p./day (and stays so even in 1950s): 15^(312^1)= 4680
+* **total**:
 
 ### Florence	
 * 1871-1905
+* **total**:
 
 ### Frankfurt	
 * 1871-1935
 * around 1900: 2p./day: 30^(312^2)= 18720
+* **total**:
 
 ### Geneva	
 * 1871-1940
 * 1900: 2p./day: 30^(312^2)= 18720
+* **total**:
 
 ### Genoa	
 * 1896-1934
 * 1934: 4p./day: 41^(312^4)= 51168
-*
+* **total**:
 
 ### Hamburg	
 * 1874-1935
 * 1913: 1p./day: 39^(312^1)= 12168
 * 1935: 6p./day: 22^(312^6)= 41184
+* **total**:
 
 ### Istanbul	
 * 1894-1933
 * 1935: 4p./day: 42^(312^4)= 52416
+* **total**:
 
 ### Lille	
 * 1871-1940
 * 1936: 4p./day: 70^(312^4)= 87360
+* **total**:
 
 ### Lisbon	
 * 1894-1935
 * 1916: 1p./day: 23^(312^1)= 7176
 * 1935: 4p./day: 20^(312^4)= 24960
+* **total**:
 
 ### London	
 * 1873-1940
 * vol. 1911 (1)(2): 16 pages per day. > 16^(365-52))= 5008p/year / 1870-1914 44years > 220352 pages
 * vol. 1933(1): 20 pages per day. > 20^(365-52))=  6260p/year / 1918-1940 > 24 years > 150240 pages
-* ...in other words, a very rough estimate of the whole prewar period would amount to not more than 370,000 pages
+* **total**:...in other words, a very rough estimate of the whole prewar period would amount to not more than 370,000 pages
 
 ### Luxembourg	
 * 1920-1935
+* **total**:
 
 ### Lyon	
 * 1870-1940
 * 1938: 10p./day: 71^(312^10)= 221520
+* **total**:
 
 ### Madrid	
 * 1871-1935
 * 1920: 10p./ day: 50^(312^10)= 156000
 * 1932: 14p./day: 15^(312^14)= 65520
+* **total**:
 
 ### Marseilles	
 * 1870-1940
+* **total**:
 
 ### Mexico	
 * 1897-1935
 * 1934: 8p./ day: 39^(312^8)= 97344
+* **total**:
 
 ### Milan	
 * 1871-1935
 * 1933: 4p./day: 65^(312^4)= 81120
+* **total**:
 
 ### Montreal	
 * 1917-1935
+* **total**:
 
 ### Moscow	
 * 1901-1914
 * 1p./day: 14^(312^1)= 4368
+* **total**:
 
 ### Nancy	
 * 1924-1940
 * 1940: 4p./day: 16^(312^4)= 19968
+* **total**:
 
 ### Nantes	
 * 1904-1940
+* **total**:
 
 ### New York	
 * 1894-1939
 * 1913: 6p./day: 20^(312^4)= 24960
 * 1935: 8p./day: 25^(312^8)= 62400
+* **total**:
 
 ### Oslo	
 * 1908-1935
 * 1910: 4p./day: 3^(312^4)= 3744
 * 1942: 4p./day: 32^(312^4)= 39936
+*
 
 ### Paris
 * 1900: 4p./day: 55^(312^4)= 68640
 * 1938: 20p./day: 40^(312^20)= 249600
+* **total**:
 
 ### Prague (XXL!)	
 * 1921-1922
 * 1p./day: 2^(312^1)= 624
+* **total**:
 
 ### Roma	
 * 1874-1935
 * 1919: 2p./day: 44^(312^2)= 27456
 * 1932: 4p./day: 16^(312^4)= 19968
+* **total**:
 
 ### Saint-Louis	
 * 1905-1913
+* **total**:
 
 ### Sint-Petersburg	
 * 1898-1915
+* **total**:
 
 ### Shanghai	
 * 1909-1911
+* **total**:
 
 ### Sofia	
 * 1909-1935
+* **total**:
 
 ### South-Africa	
 * 1895-1913
 * 1913: 4p./day: 19^(312^4)= 23712
+* **total**:
 
 ### Stockholm	
 * 1894-1935
 * 1918: 1p./day: 25^(312^1)= 7800
 * 1935: 1p./day: 17^(312^1)= 5304
+* **total**:
 
 ### Tokyo	
 * 1910-1931
+* **total**:
 
 ### Toulouse	
 * 1871-1935
+* **total**:
 
 ### Trieste	
 * 1922-1931
+* **total**:
 
 ### Turin	
 * 1871-1920
 * 1914: 1p./day: 50^(312^1)= 15600
+* **total**:
 
 ### Valparaiso	
 * 1890-1918
+* **total**:
 
 ### Vienna	
 * 1865-1935
 * 1900: 2p./ day: 36^(312^2)= 22464
 * 1935: 6p./day: 35^(312^6)= 65520
+* **total**:
 
 ### Warsaw	
 * 1896-1935
 * 1924: 1 p./day: 30^(312^1)= 9360
 * 1929: 1p./day: 10^(312^1)= 3120
+* **total**:
 
 ### Zurich	
 * 1895-1940
 * 1940: 4p./day: 46^(312^4)= 57408
-
+* **total**:
