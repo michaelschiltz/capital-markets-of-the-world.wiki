@@ -122,7 +122,7 @@
 * vols. in Rothschild left in place
 
 ### Moscow
-* vols. in TLS003 identified
+* vols. in TLS003 identified and sorted
 
 ### Nancy
 * vols. in TLS005 identified
@@ -134,7 +134,40 @@
 * vols. in TLS003 (1913, 1938, 1939) identified
 
 ### Oslo
-* 
+* vols in compactus left on shelves 9, 45-46.
+
+### Paris
+* untouched, due to the volume of this market (3 price lists and financial intelligence)
+
+### Roma
+* left on shelves
+
+### St.-Petersburg
+* sorting finished (in P6)
+
+### San Francisco
+* identified
+
+### South-African share list
+* identified, left of shelf
+
+### Stockholm
+* left on shelves
+
+### Tokyo
+* sorting finished (in P6)
+
+### Turin
+* identified in TLS005
+
+### Vienna
+* sorting finished (TLS003)
+
+### Warsaw
+* sorting finished
+
+### Zurich
+* left on shelf
 
  
 ## Barton
