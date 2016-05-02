@@ -22,7 +22,7 @@
 
 ### Basel
 * volumes 1879-1880, 1881-1882, 1888, 1883-1884, 1885-1887, 1901, 1906 to be brought to compactus room
-* vols. 1906 and 1907 found in TLS003 (corridor)
+* vols. 1906 and 1907 found in TLS003 (corridor) (now on top of Warsaw collection)
 * vols 1944 and later to be left on shelves 1, 2, 3, 33, 34, 48, 49
 
 ### Belgrad
