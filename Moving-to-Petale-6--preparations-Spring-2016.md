@@ -171,3 +171,83 @@
 
  
 ## Barton
+
+### Alexandrie
+* left as is
+
+### Algiers
+* left as is
+
+### Amsterdam
+* identified
+
+### Antwerp
+* identified
+
+### Athens
+* identified
+
+### Barcelona
+* identified
+
+### Basel
+* identified
+
+### Beyrouth
+* identified
+
+### Berlin
+* identified, including vol. 1884-1885 ~~(not in list)~~
+
+### Bern
+* identified
+
+### Bilbao
+* identified
+
+### Bordeaux
+* identified
+
+### Brussels
+* identified
+
+### Bucarest
+* identified
+
+### Buenos Aires
+* identified
+
+### Cairo
+* identified
+
+### Canada
+* identified
+
+### Caracas
+* identified
+
+### Casablanca
+* identified
+
+### Chili
+* identified
+
+### Copenhagen
+* identified
+
+### Dusseldorf
+* identified
+
+### Florence
+* identified
+
+### Frankfurt
+* identified
+* vol. 1908 double?
+
+### Hamburg
+* identified
+
+### Istanbul
+* identified
+
