@@ -8,7 +8,7 @@
 ### Amsterdam
 * 1871-1940
 * 1900: 2p./day: 30^(312^2)= 18720
-* 1921: 14p./day!!!
+* 1921: 16p./day!!!
 * 1944: 2p./day: 40^(312^2)= 24960
 * ~~**total**: 43680~~ on the basis of vol. 1921: 305760
 
@@ -45,6 +45,7 @@
 
 ### Bern	
 * 1929-1935
+* 1935: 4p./day:
 * **total**:
 
 ### Bilbao	
@@ -54,6 +55,7 @@
 
 ### Bordeaux	
 * 1893-1940
+* 1933: 4p./day
 * **total**:
 
 ### Brussels	
@@ -64,6 +66,7 @@
 
 ### Bucarest	
 * 1896-1935
+* 1933: 4p./day
 * **total**:
 
 ### Budapest	
@@ -74,6 +77,7 @@
 
 ### Buenos Aires	
 * 1895-1936
+* 1933: 64p./week(!): approx. 
 **total**:
 
 ### Cairo	
@@ -89,7 +93,8 @@
 
 ### Florence	
 * 1871-1905
-* **total**:
+* 1897: 1p./day
+* **total**: 
 
 ### Frankfurt	
 * 1871-1935
@@ -136,6 +141,7 @@
 
 ### Luxembourg	
 * 1920-1935
+* 1932: 2p./day
 * **total**:
 
 ### Lyon	
@@ -151,6 +157,7 @@
 
 ### Marseilles	
 * 1870-1940
+* 1934: 12p./day
 * **total**:
 
 ### Mexico	
@@ -165,6 +172,7 @@
 
 ### Montreal	
 * 1917-1935
+* 1934: 8p./week(!)
 * **total**:
 
 ### Moscow	
@@ -179,6 +187,7 @@
 
 ### Nantes	
 * 1904-1940
+* 1913: 2p./day
 * **total**:
 
 ### New York	
@@ -211,6 +220,7 @@
 
 ### Saint-Louis	
 * 1905-1913
+* 1913: 1p./day
 * **total**:
 
 ### Sint-Petersburg	
@@ -223,6 +233,7 @@
 
 ### Sofia	
 * 1909-1935
+* 1934: 1p./day
 * **total**:
 
 ### South-Africa	
@@ -242,10 +253,12 @@
 
 ### Toulouse	
 * 1871-1935
+* 1933: 2p./day
 * **total**:
 
 ### Trieste	
 * 1922-1931
+* (minimal)
 * **total**:
 
 ### Turin	
@@ -255,6 +268,7 @@
 
 ### Valparaiso	
 * 1890-1918
+* 2p./2weeks
 * **total**:
 
 ### Vienna	
